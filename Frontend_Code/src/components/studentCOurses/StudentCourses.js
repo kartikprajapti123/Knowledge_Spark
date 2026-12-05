@@ -348,7 +348,6 @@ import {
   RightCircleOutlined,
   LeftCircleOutlined,
   FilterOutlined,
-  SortAscendingOutlined
 } from '@ant-design/icons';
 
 const { Meta } = Card;
