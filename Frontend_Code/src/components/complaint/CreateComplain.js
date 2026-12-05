@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Form, Select, Button, Input, Card, Tag, Timeline, Row, Col, Typography, Space, message, Popconfirm } from 'antd';
-import { FormOutlined, ClockCircleOutlined, CheckCircleOutlined, LoadingOutlined, UserOutlined, SafetyOutlined, DeleteOutlined } from '@ant-design/icons';
+import { FormOutlined, ClockCircleOutlined, CheckCircleOutlined, LoadingOutlined, UserOutlined, DeleteOutlined } from '@ant-design/icons';
 import axios from 'axios';
 
 const { TextArea } = Input;
