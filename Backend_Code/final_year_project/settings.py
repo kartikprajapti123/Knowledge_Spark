@@ -33,6 +33,7 @@ ALLOWED_HOSTS = ["*","localhost:3000","localhost:8000",]
 
 INSTALLED_APPS = [
     "daphne",
+    'channels',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -79,7 +80,8 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'final_year_project.wsgi.application'
+# WSGI_APPLICATION = 'final_year_project.wsgi.application'
+ASGI_APPLICATION = 'final_year_project.asgi.application'
 
 
 # Database
